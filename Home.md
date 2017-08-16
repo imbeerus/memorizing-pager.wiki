@@ -1,5 +1,5 @@
 # Welcome to the memorizing-pager wiki!
-With this library you can use Extended ViewPager with BottomNavigationView connection that allows navigating in the opposite direction, like in Youtube App, when calling onBackPressed in Activity!
+With this library you can use custom ViewPager with BottomNavigationView connection that allows navigating in the opposite direction, like in Youtube App, when calling onBackPressed in Activity!
 
 ## YoutubeApp
 _coming soon_
