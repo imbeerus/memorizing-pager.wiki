@@ -1,7 +1,7 @@
 ## Contents
-* Project setup
-* Adding layout 
-* Setting up listeners
+* [Project setup](https://github.com/kekc42/memorizing-pager/wiki/Getting-Started#project-setup)
+* [Adding layout](https://github.com/kekc42/memorizing-pager/wiki/Getting-Started#adding-layout)
+* [Setting up listeners](https://github.com/kekc42/memorizing-pager/wiki/Getting-Started#setting-up-listeners)
 
 ## Project setup
 First, you have to import the memorizing-pager library to your Android project.
