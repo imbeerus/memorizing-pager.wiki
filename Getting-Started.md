@@ -19,7 +19,7 @@ allprojects {
 Then add the dependency to your **application-level** build.gradle
 ```
 dependencies {
-	compile 'com.github.kekc42:memorizing-pager:1.0.2'
+	compile 'com.github.kekc42:memorizing-pager:{latest-version}'
 }
 ```
 ## Adding layout 
@@ -42,9 +42,9 @@ MemorizingPager viewPager =  (MemorizingPager) findViewById(R.id.vp_content);
 NavigationManager navigationHistory = viewPager.getNavigationManager();
 ``` 
 ## Setting up listeners
-You can implement listeners in your MainActivity like in [demo app](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java#L13).
+You can implement listeners in your MainActivity like in [demo app](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java).
 
-### [BottomNavigationView.OnNavigationItemSelectedListener](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java#L81)
+### BottomNavigationView.OnNavigationItemSelectedListener
 ```
  @Override
   public boolean onNavigationItemSelected(@NonNull MenuItem item) {
@@ -60,7 +60,7 @@ In this example for more clean code we use `item.getOrder()` instead of `item.ge
 
 We can do it because of we [setup menu](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/res/menu/navigation.xml) items property `android:orderInCategory` with values from 0 to numPages (0, 1, 2 in my case).
 
-### [ViewPager.OnPageChangeListener](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java#L94)
+### ViewPager.OnPageChangeListener
 ```
  @Override
   public void onPageSelected(int position) {
@@ -77,7 +77,7 @@ We can do it because of we [setup menu](https://github.com/kekc42/memorizing-pag
 
   }
 ```
-## [onSaveInstanceState](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java#L42)
+## onSaveInstanceState
 ```
   @Override
   protected void onSaveInstanceState(Bundle outState) {
