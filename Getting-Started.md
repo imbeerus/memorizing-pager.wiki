@@ -50,6 +50,19 @@ You'll need to execute this method each time you change menu items in your Botto
 ## Setting up listeners
 You can implement listeners in your MainActivity like in [demo app](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java).
 
+### Activity.onBackPressed
+```
+ @Override
+  public void onBackPressed() {
+    if (!viewPager.isNavigationHistoryEmpty()) {
+      viewPager.setCurrentItem(viewPager.removeLastSelectedItem(), false);
+    } else if (mViewPager.getCurrentItem() != 0) {
+      viewPager.setCurrentItem(0, false);
+    } else {
+      super.onBackPressed();
+    }
+  }
+```
 ### BottomNavigationView.OnNavigationItemSelectedListener
 ```
  @Override
@@ -64,7 +77,7 @@ You can implement listeners in your MainActivity like in [demo app](https://gith
 ```
 In this example for more clean code we use `item.getOrder()` instead of `item.getItemId()` with switch statement. 
 
-We can do it because of we [setup menu](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/res/menu/navigation.xml) items property `android:orderInCategory` with values from 0 to numPages (0, 1, 2 in my case).
+We can do it because of we [setup menu](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/res/menu/navigation.xml) items property `android:orderInCategory` with values from 0 to numPages (0, 1, 2 in this case).
 
 ### ViewPager.OnPageChangeListener
 ```
