@@ -37,10 +37,16 @@ To begin, create a layout that contains a MemorizingPager and setup properties.
 * `app:numPages`    (integer) — Number of ViewPager fragments/BottomNavigationView menu items
 
 ### Init:
-Do it as you always do
+For MemorizingPager do it as you always do.
 ```
 MemorizingPager viewPager =  (MemorizingPager) findViewById(R.id.vp_content);
 ``` 
+For disabling BottomNavigationView shift mode use the helper class like below.
+```
+BottomNavigationView bottomNavigationView = (BottomNavigationView) findViewById(R.id.navigation_bar);
+BottomNavigationViewHelper.disableShiftMode(bottomNavigationView);
+``` 
+You'll need to execute this method each time you change menu items in your BottomNavigationView.
 ## Setting up listeners
 You can implement listeners in your MainActivity like in [demo app](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java).
 
