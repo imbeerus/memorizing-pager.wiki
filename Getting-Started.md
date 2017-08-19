@@ -37,9 +37,9 @@ To begin, create a layout that contains a MemorizingPager and setup properties.
 * `app:numPages`    (integer) — Number of ViewPager fragments/BottomNavigationView menu items
 
 ### Init:
+Do it as you always do
 ```
 MemorizingPager viewPager =  (MemorizingPager) findViewById(R.id.vp_content);
-NavigationManager navigationHistory = viewPager.getNavigationManager();
 ``` 
 ## Setting up listeners
 You can implement listeners in your MainActivity like in [demo app](https://github.com/kekc42/memorizing-pager/blob/master/app/src/main/java/com/examples/memorizingpager_demo/MainActivity.java).
@@ -78,20 +78,6 @@ We can do it because of we [setup menu](https://github.com/kekc42/memorizing-pag
   }
 ```
 ## onSaveInstanceState
-```
-  @Override
-  protected void onSaveInstanceState(Bundle outState) {
-    super.onSaveInstanceState(outState);
-    outState.putParcelable("your_extra_key", navigationHistory);
-  }
+The State of MemorizingPager saved automatically only when you give it an id in xml or call setId.
 
-  private void restoreInstanceState(Bundle savedInstanceState) {
-    navigationHistory = savedInstanceState.getParcelable("your_extra_key");
-    if (navigationHistory != null && !navigationHistory.isEmpty()) {
-      viewPager.setNavigationManager(navigationHistory);
-      viewPager.setCurrentItem(navigationHistory.getLastSelectedItem(), false);
-    } else {
-      navigationHistory = viewPager.getNavigationManager();
-    }
-  }
-```
+Otherwise, you have to call View#onSaveInstanceState and write the Parcelable returned to the parcel you get in Activity#onSaveInstanceState to save the state and subsequently read it and pass it to View#onRestoreInstanceState from Activity#onRestoreInstanceState.
