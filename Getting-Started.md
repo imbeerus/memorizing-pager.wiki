@@ -37,10 +37,17 @@ To begin, create a layout that contains a MemorizingPager and setup properties.
 * `app:numPages`    (integer) — Number of ViewPager fragments/BottomNavigationView menu items
 
 ### Init:
-For MemorizingPager do it as you always do.
+For MemorizingPager view do it as you always do.
 ```
 MemorizingPager viewPager =  (MemorizingPager) findViewById(R.id.vp_content);
 ``` 
+Don't forget to override getCount() in your FragmentPagerAdapter with the same count like numPages property
+```
+@Override
+  public int getCount() {
+    return NUM_PAGES;
+  }
+```
 For disabling BottomNavigationView shift mode use the helper class like below.
 ```
 BottomNavigationView bottomNavigationView = (BottomNavigationView) findViewById(R.id.navigation_bar);
