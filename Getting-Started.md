@@ -23,31 +23,20 @@ dependencies {
 }
 ```
 ## Adding layout 
-To begin, create a layout that contains a MemorizingPager and setup properties.
+To begin, create a layout that contains a MemorizingPager.
 ### XML:
 ``` 
 <com.coloredpanda.memorizingpager.MemorizingPager
     android:id="@+id/vp_content"
     android:layout_width="match_parent"
     android:layout_height="0dp"
-    android:layout_weight="1"
-    app:numPages="3" />
+    android:layout_weight="1"/>
 ```
-### Properties:
-* `app:numPages`    (integer) — Number of ViewPager fragments/BottomNavigationView menu items
-
 ### Init:
 For MemorizingPager view do it as you always do.
 ```
 MemorizingPager viewPager =  (MemorizingPager) findViewById(R.id.vp_content);
 ``` 
-Don't forget to override getCount() in your FragmentPagerAdapter with the same count like numPages property
-```
-@Override
-  public int getCount() {
-    return NUM_PAGES;
-  }
-```
 For disabling BottomNavigationView shift mode use the helper class like below.
 ```
 BottomNavigationView bottomNavigationView = (BottomNavigationView) findViewById(R.id.navigation_bar);
