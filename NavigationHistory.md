@@ -60,7 +60,7 @@ You can do something like this
         setContentView(R.layout.activity_main);
         ...
         NavigationHistory navigationHistory = savedInstanceState == null ? 
-                        new NavigationHistory() : (NavigationHistory) savedInstanceState.getParcelable("your_key");
+                    new NavigationHistory() : (NavigationHistory) savedInstanceState.getParcelable("your_key");
         ...
     }
 ```
