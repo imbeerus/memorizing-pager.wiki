@@ -1,7 +1,7 @@
 ## Contents
 * [Init](https://github.com/kekc42/memorizing-pager/wiki/NavigationHistory#init)
 * [Setting up listeners](https://github.com/kekc42/memorizing-pager/wiki/NavigationHistory#setting-up-listeners)
-* [Save and Restore state](https://github.com/kekc42/memorizing-pager/wiki/NavigationHistory#save-and-restore-state)
+* [Save and restore state](https://github.com/kekc42/memorizing-pager/wiki/NavigationHistory#save-and-restore-state)
 
 ## Init:
 ```
