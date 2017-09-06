@@ -1,8 +1,8 @@
 ## Contents
-* [Project setup](https://github.com/kekc42/memorizing-pager/wiki/Memorizing-Pager#project-setup)
-* [Adding layout](https://github.com/kekc42/memorizing-pager/wiki/Memorizing-Pager#adding-layout)
-* [Setting up listeners](https://github.com/kekc42/memorizing-pager/wiki/Memorizing-Pager#setting-up-listeners)
-* [onSaveInstanceState](https://github.com/kekc42/memorizing-pager/wiki/Memorizing-Pager#onsaveinstancestate)
+* [Project setup](https://github.com/kekc42/memorizing-pager/wiki/MemorizingPager#project-setup)
+* [Adding layout](https://github.com/kekc42/memorizing-pager/wiki/MemorizingPager#adding-layout)
+* [Setting up listeners](https://github.com/kekc42/memorizing-pager/wiki/MemorizingPager#setting-up-listeners)
+* [Save and restore state](https://github.com/kekc42/memorizing-pager/wiki/MemorizingPager#save-and-restore-state)
 
 ## Project setup
 First, you have to import the memorizing-pager library to your Android project.
@@ -92,7 +92,7 @@ We can do it because of we [setup menu](https://github.com/kekc42/memorizing-pag
 
   }
 ```
-## onSaveInstanceState
+## Save and restore state
 The State of MemorizingPager saved automatically only when you give it an id in xml or call setId.
 
 Otherwise, you have to call View#onSaveInstanceState and write the Parcelable returned to the parcel you get in Activity#onSaveInstanceState to save the state and subsequently read it and pass it to View#onRestoreInstanceState from Activity#onRestoreInstanceState.
